@@ -1,0 +1,37 @@
+id: f5a3b0f3-4258-40db-9745-74e8e34cf939
+name: Create user
+description: 
+method: POST
+url: '{{baseUrl}}/user'
+params: []
+path-variables: []
+headers:
+- key: Content-Type
+  value: application/json
+  description: 
+  enabled: true
+auth: 
+body:
+  type: json
+  raw: '{}'
+  content-type: application/json
+  form-data: 
+  binary-path: 
+  graphql-query: 
+  graphql-variables: 
+pre-script: 
+post-script: 
+settings:
+  follow-redirects: true
+  max-redirects: 10
+  verify-ssl: true
+  timeout-ms: 30000
+  proxy-url: 
+  client-cert-path: 
+  client-cert-password: 
+  ca-cert-path: 
+  http-version: 1.1
+  max-response-size-mb: 50
+  disable-cookies: false
+  retain-headers-on-redirect: false
+  send-no-cache: false

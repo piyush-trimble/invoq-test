@@ -1,0 +1,41 @@
+id: 6b4850ac-d18a-4e63-84ba-64ed3feea6e8
+name: Updates a pet in the store with form data
+description: 
+method: POST
+url: '{{baseUrl}}/pet/{{petId}}'
+params: []
+path-variables: []
+headers: []
+auth: 
+body:
+  type: form-data
+  raw: 
+  content-type: 
+  form-data:
+  - key: name
+    value: ''
+    description: 
+    enabled: true
+  - key: status
+    value: ''
+    description: 
+    enabled: true
+  binary-path: 
+  graphql-query: 
+  graphql-variables: 
+pre-script: 
+post-script: 
+settings:
+  follow-redirects: true
+  max-redirects: 10
+  verify-ssl: true
+  timeout-ms: 30000
+  proxy-url: 
+  client-cert-path: 
+  client-cert-password: 
+  ca-cert-path: 
+  http-version: 1.1
+  max-response-size-mb: 50
+  disable-cookies: false
+  retain-headers-on-redirect: false
+  send-no-cache: false

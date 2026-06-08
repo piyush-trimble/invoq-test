@@ -1,0 +1,20 @@
+version: 1
+type: collection
+name: Swagger Petstore
+description: 
+auth: 
+variables:
+- key: baseUrl
+  value: https://petstore.swagger.io/v2
+  local-value: 
+  type: default
+  enabled: true
+headers: []
+pre-script: 
+post-script: 
+tests: 
+documentation: 
+presets:
+  request-url: ''
+  request-method: GET
+sort-order: 0

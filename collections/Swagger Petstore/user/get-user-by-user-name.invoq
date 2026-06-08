@@ -1,0 +1,26 @@
+id: 4cb14baa-1fe3-435a-a6ee-0a397ad6c197
+name: Get user by user name
+description: 
+method: GET
+url: '{{baseUrl}}/user/{{username}}'
+params: []
+path-variables: []
+headers: []
+auth: 
+body: 
+pre-script: 
+post-script: 
+settings:
+  follow-redirects: true
+  max-redirects: 10
+  verify-ssl: true
+  timeout-ms: 30000
+  proxy-url: 
+  client-cert-path: 
+  client-cert-password: 
+  ca-cert-path: 
+  http-version: 1.1
+  max-response-size-mb: 50
+  disable-cookies: false
+  retain-headers-on-redirect: false
+  send-no-cache: false

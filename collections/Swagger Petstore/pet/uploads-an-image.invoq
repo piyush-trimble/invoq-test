@@ -1,0 +1,41 @@
+id: 2d1a497a-c93d-49d0-99ca-a31f6ebc6482
+name: uploads an image
+description: 
+method: POST
+url: '{{baseUrl}}/pet/{{petId}}/uploadImage'
+params: []
+path-variables: []
+headers: []
+auth: 
+body:
+  type: form-data
+  raw: 
+  content-type: 
+  form-data:
+  - key: additionalMetadata
+    value: ''
+    description: 
+    enabled: true
+  - key: file
+    value: ''
+    description: 
+    enabled: true
+  binary-path: 
+  graphql-query: 
+  graphql-variables: 
+pre-script: 
+post-script: 
+settings:
+  follow-redirects: true
+  max-redirects: 10
+  verify-ssl: true
+  timeout-ms: 30000
+  proxy-url: 
+  client-cert-path: 
+  client-cert-password: 
+  ca-cert-path: 
+  http-version: 1.1
+  max-response-size-mb: 50
+  disable-cookies: false
+  retain-headers-on-redirect: false
+  send-no-cache: false

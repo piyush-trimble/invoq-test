@@ -1,0 +1,26 @@
+id: 448339e7-959e-4dfe-a706-40bb5193ba08
+name: Find purchase order by ID
+description: 
+method: GET
+url: '{{baseUrl}}/store/order/{{orderId}}'
+params: []
+path-variables: []
+headers: []
+auth: 
+body: 
+pre-script: 
+post-script: 
+settings:
+  follow-redirects: true
+  max-redirects: 10
+  verify-ssl: true
+  timeout-ms: 30000
+  proxy-url: 
+  client-cert-path: 
+  client-cert-password: 
+  ca-cert-path: 
+  http-version: 1.1
+  max-response-size-mb: 50
+  disable-cookies: false
+  retain-headers-on-redirect: false
+  send-no-cache: false

@@ -1,0 +1,30 @@
+id: 91512fde-76b6-4beb-bbb8-62691ca1502b
+name: Deletes a pet
+description: 
+method: DELETE
+url: '{{baseUrl}}/pet/{{petId}}'
+params: []
+path-variables: []
+headers:
+- key: api_key
+  value: ''
+  description: 
+  enabled: true
+auth: 
+body: 
+pre-script: 
+post-script: 
+settings:
+  follow-redirects: true
+  max-redirects: 10
+  verify-ssl: true
+  timeout-ms: 30000
+  proxy-url: 
+  client-cert-path: 
+  client-cert-password: 
+  ca-cert-path: 
+  http-version: 1.1
+  max-response-size-mb: 50
+  disable-cookies: false
+  retain-headers-on-redirect: false
+  send-no-cache: false

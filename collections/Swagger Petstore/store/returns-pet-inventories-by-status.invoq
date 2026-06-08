@@ -1,0 +1,26 @@
+id: f9991dac-9e75-4f72-8db7-87a5f37fb48c
+name: Returns pet inventories by status
+description: 
+method: GET
+url: '{{baseUrl}}/store/inventory'
+params: []
+path-variables: []
+headers: []
+auth: 
+body: 
+pre-script: 
+post-script: 
+settings:
+  follow-redirects: true
+  max-redirects: 10
+  verify-ssl: true
+  timeout-ms: 30000
+  proxy-url: 
+  client-cert-path: 
+  client-cert-password: 
+  ca-cert-path: 
+  http-version: 1.1
+  max-response-size-mb: 50
+  disable-cookies: false
+  retain-headers-on-redirect: false
+  send-no-cache: false

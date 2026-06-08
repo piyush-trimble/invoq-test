@@ -1,0 +1,9 @@
+# Invoq — user-local state (do not commit)
+.invoq/session.yaml
+.invoq/history/
+.invoq/cookies.yaml
+.invoq/runner-results/
+.invoq/cache/
+environments/.active
+*.local.yaml
+*.secret

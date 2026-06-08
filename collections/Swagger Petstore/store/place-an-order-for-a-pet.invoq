@@ -1,0 +1,37 @@
+id: 427808d2-c67e-482f-9625-bc4405e214ff
+name: Place an order for a pet
+description: 
+method: POST
+url: '{{baseUrl}}/store/order'
+params: []
+path-variables: []
+headers:
+- key: Content-Type
+  value: application/json
+  description: 
+  enabled: true
+auth: 
+body:
+  type: json
+  raw: '{}'
+  content-type: application/json
+  form-data: 
+  binary-path: 
+  graphql-query: 
+  graphql-variables: 
+pre-script: 
+post-script: 
+settings:
+  follow-redirects: true
+  max-redirects: 10
+  verify-ssl: true
+  timeout-ms: 30000
+  proxy-url: 
+  client-cert-path: 
+  client-cert-password: 
+  ca-cert-path: 
+  http-version: 1.1
+  max-response-size-mb: 50
+  disable-cookies: false
+  retain-headers-on-redirect: false
+  send-no-cache: false

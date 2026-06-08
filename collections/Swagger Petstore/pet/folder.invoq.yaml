@@ -1,0 +1,12 @@
+version: 1
+type: folder
+name: pet
+description: 
+auth: 
+headers: []
+variables: []
+pre-script: 
+post-script: 
+tests: 
+docs: 
+sort-order: 0

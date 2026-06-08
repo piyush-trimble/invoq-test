@@ -1,0 +1,37 @@
+id: 52581b82-e311-44ab-8713-7a22e2a23f33
+name: Update an existing pet
+description: 
+method: PUT
+url: '{{baseUrl}}/pet'
+params: []
+path-variables: []
+headers:
+- key: Content-Type
+  value: application/json
+  description: 
+  enabled: true
+auth: 
+body:
+  type: json
+  raw: '{}'
+  content-type: application/json
+  form-data: 
+  binary-path: 
+  graphql-query: 
+  graphql-variables: 
+pre-script: 
+post-script: 
+settings:
+  follow-redirects: true
+  max-redirects: 10
+  verify-ssl: true
+  timeout-ms: 30000
+  proxy-url: 
+  client-cert-path: 
+  client-cert-password: 
+  ca-cert-path: 
+  http-version: 1.1
+  max-response-size-mb: 50
+  disable-cookies: false
+  retain-headers-on-redirect: false
+  send-no-cache: false
